@@ -44,7 +44,7 @@
 					</div>
 					<div class="mt-4">
 						<small>Время работы:</small>
-						<p class="company-h3">Пн-Пт с 8:30 - 17:00. Выходные: Сб-Вс</p>
+						<p class="company-h3">Пн–Пт: с 8:30 до 17:00. Выходные: Сб–Вс</p>
 					</div>
 
 					<div class="tel-email tel-email-two row mt-4">
