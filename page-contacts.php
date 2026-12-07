@@ -39,7 +39,7 @@
 					<div class="tel-email row mt-4">
 						<div class="col-12">
 							<small>Адрес:</small>
-							<p class="company-h3">390046, г. Рязань,ул. Полевая,д. 1</p>
+							<p class="company-h3">390046, г. Рязань, ул. Полевая, д. 1</p>
 						</div>
 					</div>
 					<div class="mt-4">
@@ -54,7 +54,7 @@
 								<a href="tel:+74912202526">8 (4912) 20-25-26</a>
 							</p>
 
-							<a href="tg://resolve?domain=RDK62" class="d-flex align-items-center gap-2 lh-1 mb-2 social-links">
+							<a href="https://t.me/RDK62" class="d-flex align-items-center gap-2 lh-1 mb-2 social-links">
 								<img src="https://domofon62.ru/wp-content/themes/domoftwo/img/ico/telegram-ico.svg" alt="" class="" />
 								<p class="chasy fw-bold p-0 m-0">@RDK62</p>
 							</a>
@@ -65,7 +65,7 @@
 								<a href="tel:+74912255046">8 (4912) 25-50-46</a>
 							</p>
 
-							<a href="tg://resolve?domain=RDK62bot" class="d-flex align-items-center gap-2 lh-1 mb-2 social-links">
+							<a href="https://t.me/RDK62bot" class="d-flex align-items-center gap-2 lh-1 mb-2 social-links">
 								<img src="https://domofon62.ru/wp-content/themes/domoftwo/img/ico/telegram-ico.svg" alt="" class="" />
 								<p class="chasy fw-bold p-0 m-0">@RDK62bot</p>
 							</a>

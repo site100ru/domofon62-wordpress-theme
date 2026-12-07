@@ -35,7 +35,7 @@
 				?>
 				<p class="policy"><a href="<?php get_site_url(); ?>/informacziya-dlya-klientov/">Информация для клиентов</a></p>
 				<p class="policy"><a href="<?php echo get_template_directory_uri(); ?>/oferta_6234057300.pdf" target="_blank">Публичная оферта</a></p>
-				<p class="policy"><a href="<?php get_site_url(); ?>/privacy-policy/">Политика конфиденциальности</a></p>
+				<p class="policy"><a href="<?php get_site_url(); ?>/privacy-policy/" target="_blank" rel="noopener">Политика конфиденциальности</a></p>
 			</div>
 
 			<div class="col-12 col-md-6 col-lg-3">

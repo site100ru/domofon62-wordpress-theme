@@ -50,22 +50,22 @@
                                 %3$s
                                 <li class="menu-item nav-item d-block d-lg-none header-tel header-tel-one">
                                     <p class="chasy pt-2 fw-bold mb-0 lh-1">Отдел продаж:</p>
-                                    <p class="chasy pt-1 m-0">Пн-Пт: c 8-30 до 17-00</p>
+                                    <p class="chasy pt-1 m-0">Пн–Пт: с 8:30 до 17:00</p>
                                     <p class="tel-header py-1 mb-0">
                                         <a href="tel:+74912202526" class="p-0">8 (4912) 20-25-26</a>
                                     </p>
-                                    <a href="tg://resolve?domain=RDK62" class="d-flex align-items-center gap-2 lh-1 mb-2 social-links p-0">
+                                    <a href="https://t.me/RDK62" class="d-flex align-items-center gap-2 lh-1 mb-2 social-links p-0">
                                         <img src="https://domofon62.ru/wp-content/themes/domoftwo/img/ico/telegram-ico.svg" alt="" width="40" height="40">
                                         <p class="chasy fw-bold p-0 m-0">@RDK62</p>
                                     </a>
                                 </li>
                                 <li class="menu-item nav-item d-block d-lg-none header-tel header-tel-two">
                                     <p class="chasy pt-2 fw-bold mb-0 lh-1">Служба поддержки:</p>
-                                    <p class="chasy pt-1 m-0">Пн-Пт: c 8-30 до 17-00</p>
+                                    <p class="chasy pt-1 m-0">Пн–Пт: с 8:30 до 17:00</p>
                                     <p class="tel-header py-1 mb-0">
                                         <a href="tel:+74912255046" class="p-0">8 (4912) 25-50-46</a>
                                     </p>
-                                    <a href="tg://resolve?domain=RDK62bot" class="d-flex align-items-center gap-2 lh-1 mb-2 social-links p-0">
+                                    <a href="https://t.me/RDK62bot" class="d-flex align-items-center gap-2 lh-1 mb-2 social-links p-0">
                                         <img src="https://domofon62.ru/wp-content/themes/domoftwo/img/ico/telegram-ico.svg" alt="" width="40" height="40">
                                         <p class="chasy fw-bold p-0 m-0">@RDK62bot</p>
                                     </a>
@@ -107,23 +107,23 @@
 					<div class="d-none d-lg-flex align-items-center justify-content-end" style="column-gap: 25px;">
 						<div class="text-md-end">
 							<p class="chasy pt-2 fw-bold mb-0 lh-1">Отдел продаж:</p>
-							<p class="chasy pt-1 m-0">Пн-Пт: c 8-30 до 17-00</p>
+							<p class="chasy pt-1 m-0">Пн–Пт: с 8:30 до 17:00</p>
 							<p class="tel-header pt-1 mb-0">
 								<a href="tel:+74912202526">8 (4912) 20-25-26</a>
 							</p>
-							<a href="tg://resolve?domain=RDK62" target="_blank" class="d-flex justify-content-end align-items-center gap-2 lh-1 mb-2 social-links">
+							<a href="https://t.me/RDK62" target="_blank" class="d-flex justify-content-end align-items-center gap-2 lh-1 mb-2 social-links">
 								<img src="https://domofon62.ru/wp-content/themes/domoftwo/img/ico/telegram-ico.svg" alt="" width="43" height="43">
 								<p class="chasy fw-bold p-0 m-0">@RDK62</p>
 							</a>
 						</div>
 						<div class="text-md-end">
 							<p class="chasy pt-2 fw-bold mb-0 lh-1">Служба поддержки:</p>
-							<p class="chasy pt-1 m-0">Пн-Пт: c 8-30 до 17-00</p>
+							<p class="chasy pt-1 m-0">Пн–Пт: с 8:30 до 17:00</p>
 							<p class="tel-header pt-1 mb-0">
 								<a href="tel:+74912255046">8 (4912) 25-50-46</a>
 							</p>
 							<div class="header-social">
-								<a href="tg://resolve?domain=RDK62bot" target="_blank" class="d-flex align-items-center gap-2 lh-1 mb-2 social-links">
+								<a href="https://t.me/RDK62bot" target="_blank" class="d-flex align-items-center gap-2 lh-1 mb-2 social-links">
 									<img src="https://domofon62.ru/wp-content/themes/domoftwo/img/ico/telegram-ico.svg" alt="" width="43" height="43" />
 									<p class="chasy fw-bold p-0 m-0">@RDK62bot</p>
 								</a>

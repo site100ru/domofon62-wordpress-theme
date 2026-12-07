@@ -11,15 +11,14 @@
     ?>">
 					<img src="<?php echo esc_url($footer_logo["url"]); ?>" alt="<?php echo esc_attr($footer_logo["alt"]); ?>" loading="lazy" decoding="async" />
 				</a>
-				<p class="string-ryazan-footer mt-2 mb-1">
-					<?php
-     $header_desc = get_field("header_desc", 5);
-     echo $header_desc;
-     ?>
-				</p>
-				<p class="copyright text-start mb-1">ИНН 6234057300</p>
-				<p class="copyright text-start">©РДК, <?php echo date("Y"); ?></p>
-				<div class="mt-1"><iframe src="https://yandex.ru/sprav/widget/rating-badge/1026973892?type=rating" width="150" height="50" style="border:0" loading="lazy" title="Рейтинг в Яндекс Справочнике"></iframe></div>
+				<div class="footer-company">
+					<p class="string-ryazan-footer">ООО Рязанская<br>домофонная компания</p>
+					<p class="string-ryazan-footer">390046, г.&nbsp;Рязань, ул.&nbsp;Есенина,<br>д.&nbsp;116/1, пом.&nbsp;12</p>
+					<p class="string-ryazan-footer">ИНН 6234057300</p>
+					<p class="string-ryazan-footer">ОГРН 1086234008585</p>
+					<p class="copyright text-start">© РДК, <?php echo date("Y"); ?></p>
+				</div>
+				<div><iframe src="https://yandex.ru/sprav/widget/rating-badge/1026973892?type=rating" width="150" height="50" style="border:0" loading="lazy" title="Рейтинг в Яндекс Справочнике"></iframe></div>
 			</div>
 
 			<div class="col-12 col-md-6 col-lg-3">
@@ -39,11 +38,11 @@
 			<div class="col-12 col-md-6 col-lg-3 text-start text-lg-end footer-end">
 				<div class="">
 					<p class="chasy pt-2 fw-bold mb-0 lh-1">Отдел продаж:</p>
-					<p class="chasy pt-1 m-0">Пн-Пт: c 8-30 до 17-00</p>
+					<p class="chasy pt-1 m-0">Пн–Пт: с 8:30 до 17:00</p>
 					<p class="tel-header pt-1 mb-0">
 						<a href="tel:+74912202526">8 (4912) 20-25-26</a>
 					</p>
-					<a href="tg://resolve?domain=RDK62" class="d-flex justify-content-start justify-content-lg-end align-items-center gap-2 lh-1 mb-3 social-links">
+					<a href="https://t.me/RDK62" class="d-flex justify-content-start justify-content-lg-end align-items-center gap-2 lh-1 mb-3 social-links">
 						<img src="https://domofon62.ru/wp-content/themes/domoftwo/img/ico/telegram-ico.svg" alt="" width="43" height="43" loading="lazy" />
 						<p class="chasy fw-bold p-0 m-0">@RDK62</p>
 					</a>
@@ -51,11 +50,11 @@
 
 				<div class="">
 					<p class="chasy pt-2 fw-bold mb-0 lh-1">Служба поддержки:</p>
-					<p class="chasy pt-1 m-0">Пн-Пт: c 8-30 до 17-00</p>
+					<p class="chasy pt-1 m-0">Пн–Пт: с 8:30 до 17:00</p>
 					<p class="tel-header pt-1 mb-0">
 						<a href="tel:+74912255046">8 (4912) 25-50-46</a>
 					</p>
-					<a href="tg://resolve?domain=RDK62bot" class="d-flex justify-content-start justify-content-lg-end align-items-center gap-2 lh-1 mb-3 social-links">
+					<a href="https://t.me/RDK62bot" class="d-flex justify-content-start justify-content-lg-end align-items-center gap-2 lh-1 mb-3 social-links">
 						<img src="https://domofon62.ru/wp-content/themes/domoftwo/img/ico/telegram-ico.svg" alt="" width="43" height="43" loading="lazy" />
 						<p class="chasy fw-bold p-0 m-0">@RDK62bot</p>
 					</a>
@@ -197,7 +196,7 @@
 	</div>
 
 	<div id="telegramBtn" class="callback-telegram-button" data-bs-toggle="tooltip" data-bs-placement="left" data-bs-custom-class="custom-tooltip" data-bs-title="Telegram">
-		<a href="tg://resolve?domain=RDK62" target="_blank" aria-label="Написать в Telegram">
+		<a href="https://t.me/RDK62" target="_blank" aria-label="Написать в Telegram">
 			<div class="callback-telegram-button-ico"></div>
 		</a>
 	</div>

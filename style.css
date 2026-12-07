@@ -900,6 +900,23 @@
    background-color: var(--primary-blue);
  }
 
+ .footer-company {
+   margin-top: 15px;
+ }
+
+ .footer-company p {
+   margin: 0 0 8px;
+   white-space: nowrap;
+ }
+
+ .footer-company .string-ryazan-footer {
+   line-height: 20px;
+ }
+
+ .footer-company .copyright {
+   margin: 11px 0 15px;
+ }
+
  .footer {
    padding: 45px 0;
    max-height: 100%;
