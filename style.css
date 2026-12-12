@@ -999,6 +999,10 @@
    margin-bottom: 20px;
  }
 
+ .provizor-card--store.provizor-card .provizor-card-title {
+    margin: 0
+  }
+
  .provizor-card p:not(.provizor-card-title) {
    margin: 0 0 16px;
  }
