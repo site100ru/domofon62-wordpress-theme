@@ -18,7 +18,6 @@
 					<p class="string-ryazan-footer">ОГРН 1086234008585</p>
 					<p class="copyright text-start">© РДК, <?php echo date("Y"); ?></p>
 				</div>
-				<div><iframe src="https://yandex.ru/sprav/widget/rating-badge/1026973892?type=rating" width="150" height="50" style="border:0" loading="lazy" title="Рейтинг в Яндекс Справочнике"></iframe></div>
 			</div>
 
 			<div class="col-12 col-md-6 col-lg-3">
@@ -59,10 +58,6 @@
 						<p class="chasy fw-bold p-0 m-0">@RDK62bot</p>
 					</a>
 				</div>
-
-				<button type="button" class="btn-reset" data-bs-toggle="modal" data-bs-target="#dostupModal">
-					<span class="action-btn">Получить доступ</span>
-				</button>
 			</div>
 
 			<!-- 			<div class="col-12 col-md-6 col-lg-3">
@@ -86,6 +81,28 @@
      ?></div></a>
 				</div>
 			</div> -->
+		</div>
+
+		<div class="footer-bottom d-flex flex-column flex-lg-row align-items-start align-items-lg-center justify-content-between gap-3">
+			<div>
+				<iframe src="https://yandex.ru/sprav/widget/rating-badge/1026973892?type=rating" width="150" height="50" style="border:0;display:block" loading="lazy" title="Рейтинг в Яндекс Справочнике"></iframe>
+			</div>
+			<div class="d-flex flex-wrap flex-xl-nowrap align-items-center gap-3 footer-apps">
+				<p class="string-ryazan-footer m-0">Скачать приложение Provizor:</p>
+				<div class="d-flex gap-3">
+					<a href="https://apps.apple.com/ru/app/provizortech-%D1%83%D0%BC%D0%BD%D1%8B%D0%B9-%D0%B4%D0%BE%D0%BC%D0%BE%D1%84%D0%BE%D0%BD/id1584167736" target="_blank" rel="noopener">
+						<img src="<?php echo get_template_directory_uri(); ?>/img/ico/app-store-badge.png" alt="Скачать Provizor в App Store" width="140" height="50" loading="lazy" decoding="async" />
+					</a>
+					<a href="https://play.google.com/store/apps/details?id=com.rightside.provizor&amp;hl=ru" target="_blank" rel="noopener">
+						<img src="<?php echo get_template_directory_uri(); ?>/img/ico/google-play-badge.png" alt="Скачать Provizor в Google Play" width="140" height="50" loading="lazy" decoding="async" />
+					</a>
+				</div>
+			</div>
+			<div>
+				<button type="button" class="btn-reset" data-bs-toggle="modal" data-bs-target="#dostupModal">
+					<span class="action-btn">Получить доступ</span>
+				</button>
+			</div>
 		</div>
 
 

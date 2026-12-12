@@ -910,6 +910,7 @@
  }
 
  .footer-company .string-ryazan-footer {
+   font-size: 16px;
    line-height: 20px;
  }
 
@@ -921,6 +922,153 @@
    padding: 45px 0;
    max-height: 100%;
    width: 100%;
+ }
+
+ .footer-bottom {
+   margin-top: -15px;
+   padding-bottom: 45px;
+ }
+
+ .footer-apps p {
+   font-size: 16px;
+ }
+
+ .footer-apps a {
+   transition: opacity 0.3s;
+ }
+
+ .footer-apps img {
+   display: block;
+   border-radius: 5px;
+ }
+
+ .footer-apps a:hover {
+   opacity: 0.8;
+ }
+
+ /* Информация для клиентов: блок «Приложение Provizor» (HTML вставлен в контент страницы) */
+ .page-id-18025 h2.wp-block-heading {
+   font-size: 22px;
+   line-height: 30px;
+   padding-top: 48px;
+ }
+
+ .provizor {
+   font-size: 16px;
+   line-height: 1.5;
+   color: #000;
+ }
+
+ .provizor p {
+   margin: 0 0 24px;
+ }
+
+ .provizor-subtitle {
+   font-family: 'ALSSchlangeSansBold', sans-serif;
+   font-size: 22px;
+   line-height: 30px;
+   letter-spacing: 0.02em;
+   color: var(--primary-blue);
+   margin: 16px 0 24px;
+ }
+
+ .provizor-grid {
+   display: grid;
+   grid-template-columns: 1fr;
+   gap: 24px;
+   margin-bottom: 24px;
+ }
+
+ .provizor-card {
+   display: flex;
+   gap: 20px;
+   padding: 20px;
+   background: #fff;
+   border-radius: 5px;
+ }
+
+ .provizor-card .provizor-card-title {
+   font-family: 'ALSSchlangeSansBold', sans-serif;
+   font-size: 22px;
+   line-height: 1.2;
+   letter-spacing: 0.02em;
+   margin: 0 0 10px;
+ }
+
+ .provizor-card--step .provizor-card-title {
+   margin-bottom: 20px;
+ }
+
+ .provizor-card p:not(.provizor-card-title) {
+   margin: 0 0 16px;
+ }
+
+ .provizor-card p:last-child {
+   margin-bottom: 0;
+ }
+
+ .provizor-card--store {
+   align-items: center;
+ }
+
+ .provizor-card--store img {
+   flex: none;
+   width: 100px;
+   height: 100px;
+ }
+
+ .provizor-card--step > div {
+   flex: 1 1 auto;
+ }
+
+ .provizor-card--step img {
+   flex: none;
+   align-self: flex-start;
+   width: 134px;
+   height: auto;
+   border-radius: 10px;
+ }
+
+ .provizor-btn {
+   display: inline-block;
+   padding: 12px 20px;
+   font-family: 'Gilroy-Semibold', sans-serif;
+   font-size: 13px;
+   line-height: 16px;
+   color: #fff !important;
+   text-decoration: none !important;
+   background: var(--secondary-pale-blue);
+   border-radius: 5px;
+   transition: opacity 0.3s;
+ }
+
+ .provizor-btn:hover {
+   opacity: 0.85;
+ }
+
+ .provizor-card a:not(.provizor-btn) {
+   color: inherit;
+   text-decoration: underline;
+ }
+
+ .provizor-note {
+   margin-top: 16px;
+   padding: 20px;
+   background: #dfe9fd;
+   border-left: 3px solid var(--secondary-pale-blue);
+   border-radius: 5px;
+ }
+
+ @media (min-width: 992px) {
+   .provizor-grid {
+     grid-template-columns: 1fr 1fr;
+   }
+ }
+
+ @media (max-width: 575px) {
+   .provizor-card--step img {
+     width: 100px;
+   }
  }
 
  .copyright {

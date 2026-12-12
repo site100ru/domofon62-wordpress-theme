@@ -1764,10 +1764,6 @@ input.wpcf7-form-control.wpcf7-tel {
 }
 
 @media (max-width: 768px) {
-	body {
-		padding-bottom: 60px;
-	}
-
 	.title-modal {
 		font-size: 18px;
 	}
